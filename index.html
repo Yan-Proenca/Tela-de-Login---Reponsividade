@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+</head>
+<body>
+      
+    <header>
+        <div class="logo">
+            <h1>YouVSWorld</h1>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li> <a href="">Home</a></li>
+                <li> <a href="">Contato</a></li>
+                <li> <a href="">Ajuda</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <video autoplay muted loop playsinline class="video-bg">
+         <source src="asset/1acdfac7-fa3b-4d3f-8bd7-54558af61b7f.mp4.mp4" type="video/mp4" />
+            </video>  
+    
+    <div class="container" ID="container">
+        <h1>Login</h1>
+    
+    <form action="" method="post" id="form-login">
+        <label for="nome">Nome Completo</label>
+        <input type="text" name="nome" id="nome" placeholder="Digite aqui o seu nome" maxlength="30" required>
+
+        <label for="password">Senha</label>
+        <input type="password" name="password" id="password" placeholder="Digite sua senha aqui" maxlength="15" required>
+
+        <input type="submit" value="Entrar" class="btEnviar">
+
+        <p>Não tem cadastro? <a href="#" id="link-cadastro">Clique Aqui!</a></p>
+            <div class="social-menu">
+                <ul>
+                    <li><a href="" target="_blank"><img src="asset/microsoft.jpg" alt=""></a></li>
+                    <li><a href="" target="_blank"><img src="asset/GOOGLE.jfif" alt=""></a></li>
+                    <li><a href="" target="_blank"><img src="asset/facebook.jfif" alt=""></a></li>
+                </ul>
+            </div>
+    </form>
+
+<form action="" method="post" id="form-cadastro" style="display: none;">
+    <label for="novoUsuario">Nome de Usuário</label>
+    <input type="text" name="novoUsuario" id="novoUsuario" placeholder="Digite seu nome de usuário" required>
+
+    <label for="novaSenha">Senha</label>
+    <input type="password" name="novaSenha" id="novaSenha" placeholder="Digite sua senha" required>
+
+    <label for="confirmarSenha">Confirmar Senha</label>
+    <input type="password" name="confirmarSenha" id="confirmarSenha" placeholder="Confirme sua senha" required>
+
+    <input type="submit" value="Cadastrar" class="btEnviar">
+
+    <p>Já tem uma conta? <a href="#" id="link-login">Clique Aqui!</a></p>
+   </form>
+
+    </div>
+    </main>
+    <footer>
+        <a href="">Clique aqui para saber mais obre nós!</a>
+    </footer>
+    <script src="alternar.js" defer></script>
+
+
+</body>
+</html>
+
+

@@ -1,0 +1,306 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: #f4f4f4;
+}
+
+@media screen and (max-width: 768px) and (orientation: landscape) {
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: black;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+  }
+
+  body *:not(.aviso) {
+    display: none !important; 
+  }
+
+  body::before {
+    content: "Por favor, use o celular na vertical (modo retrato).";
+  }
+}
+
+a{
+    color: #f4f4f4;
+}
+
+a:hover{
+    color: #767e82;
+}
+/*NAVEGAÇÃO*/
+header {
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(3px);         
+    -webkit-backdrop-filter: blur(5px); 
+    height: 70px;
+    color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    padding-left: 10%;
+    width: 100%;
+    justify-content: space-between;
+    border-bottom: 2px solid #fff;
+    box-shadow: 0 0 15px #ffffff88, 0 0 30px #ffffff55, 0 0 60px #ffffff33;
+    animation: brilho 3s infinite alternate;
+    @media (max-width: 768px){
+      font-size: small;
+    }
+}
+
+
+.logo{
+  width: 20%;
+  font-size: 16px;
+  display: flex;
+  text-align: center;
+  @media (max-width: 768px) {
+    font-size: 16px;
+    
+  }
+}
+
+.menu{
+display: flex;
+width: 200px;
+gap: 1rem;
+align-items: center;
+}
+
+header nav a {
+  display: none;
+}
+
+@media(min-width:768px){
+  header nav a {
+    display: block;
+  }
+}
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  gap: 10px
+}
+
+
+.menu ul li a {
+  text-decoration: none;
+  color: var(--cor-text0);
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+  
+}
+
+
+
+
+
+/*FUNDO LOGIN*/
+main {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    @media(max-width:480px){
+     justify-content: center;
+
+}
+
+    
+}
+
+.video-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+}
+
+.empresa{
+    width: 500px;
+    height: 500px;
+}
+
+
+/*TELA DE LOGIN*/
+#container {
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(30px);         
+    -webkit-backdrop-filter: blur(5px); 
+    width: 400px;
+    height: 70%;
+    border-radius: 15px;                 
+    padding: 1rem 1rem;
+    margin-right: 10%;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    z-index: 1000;
+    border: 2px solid #fff;
+    box-shadow: 0 0 15px #ffffff88, 0 0 30px #ffffff55, 0 0 60px #ffffff33;
+    animation: brilho 3s infinite alternate;
+    @media(max-width:768px){
+      width: 40%;
+      margin-right: 5%;
+      @media(max-width:468px){
+        width: 90%;
+        margin-right: 0;
+   }
+  }
+   
+}
+
+#form-login, #form-cadastro {
+  display: flex;
+  justify-content: space-around;
+  padding: 2rem;
+  flex-wrap: wrap;
+  width: 100%;
+  height: 100%;
+}
+
+
+
+label {
+  display: flex;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  height: 50px;
+  margin-bottom: 1rem;
+  border-radius: 30px;
+  display: flex;
+  padding: 1rem 1rem;
+  font-size: medium;
+}
+
+
+
+.btEnviar {
+  width: 100%;
+  height: 45px;
+  padding: 10px;
+  background-color: #2f3d4f;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 1.0s;
+}
+
+.btEnviar:hover {
+  transition: 1.0s;
+  transform: scale(1.04);
+  background-color: #767e82;
+    
+}
+
+.social-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 70px;
+}
+
+.social-menu ul {
+  display: flex;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  gap: 20px;
+}
+
+.social-menu ul li {
+  list-style: none;
+  margin: 0;
+}
+
+.social-menu ul li .fa {
+  color: #000000;
+  font-size: 25px;
+  line-height: 50px;
+  transition: .5s;
+}
+
+.social-menu ul li .fa:hover {
+  color: #ffffff;
+}
+
+.social-menu ul li a {
+  display: flex;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  text-align: center;
+  transition: 0.5s;
+  transform: translate(0,0px);
+  align-items: center;
+  justify-content: center;
+}
+
+.social-menu ul li a:hover {
+  transform: translate(0, -10px);
+}
+
+.social-menu img {
+  border-radius: 50%;
+  height: 90%;
+  width: 90%;
+  object-fit: cover;
+}
+
+.social-menu ul li:nth-child(1) a:hover {
+  background-color: #f7f7f7; 
+}
+
+.social-menu ul li:nth-child(2) a:hover {
+  background-color: #fafafa; 
+}
+
+.social-menu ul li:nth-child(3) a:hover {
+  background-color: #f1efef; 
+}
+
+footer {
+  height: 5vh;
+  color: #f4f4f4;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+}
